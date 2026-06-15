@@ -1,0 +1,48 @@
+name: food_delivery_app
+description: "A Flutter food delivery app with SQLite, go_router, and layered architecture."
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navigation
+  go_router: ^14.6.3
+
+  # Local database
+  sqflite: ^2.4.2
+  sqflite_common_ffi: ^2.3.4
+  path: ^1.9.1
+
+  # State management
+  provider: ^6.1.5+1
+
+  # UI & fonts
+  google_fonts: ^8.1.0
+  flutter_credit_card: ^4.1.0
+
+  # Utilities
+  intl: ^0.20.2
+  collection: ^1.19.0
+  crypto: ^3.0.5
+  sqflite_common_ffi_web: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - lib/assets/images/burgers/
+    - lib/assets/images/desserts/
+    - lib/assets/images/drinks/
+    - lib/assets/images/shawarma/
+    - lib/assets/images/sides/
+    - lib/assets/images/
